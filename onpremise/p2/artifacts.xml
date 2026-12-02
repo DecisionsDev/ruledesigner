@@ -1,0 +1,1506 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<repository name='ODM Rules Studio - Features p2' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1'>
+  <properties size='1'>
+    <property name='p2.timestamp' value='1794331877458'/>
+  </properties>
+  <mappings size='3'>
+    <rule filter='(&amp; (classifier=osgi.bundle))' output='${repoUrl}/plugins/${id}_${version}.jar'/>
+    <rule filter='(&amp; (classifier=binary))' output='${repoUrl}/binary/${id}_${version}'/>
+    <rule filter='(&amp; (classifier=org.eclipse.update.feature))' output='${repoUrl}/features/${id}_${version}.jar'/>
+  </mappings>
+  <artifacts size='134'>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.velocity' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='489898'/>
+        <property name='download.size' value='489898'/>
+        <property name='download.checksum.sha-512' value='6f037270f7d4a2ae5e374632811c6493f9db792bda430b46943e9299e808bb22167673bc6282cb837cb2f6b1a547949d63b4595d758dd8ac37258ea76543009a'/>
+        <property name='download.checksum.sha-1' value='e902f0a119a686a1e3f4e5ec484633d3256513f1'/>
+        <property name='download.checksum.sha-256' value='80197f5569b1aa239403feb5482444e3aa6b9dff9385865b81da37d826502d51'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.res' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='281023'/>
+        <property name='download.size' value='281023'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.res'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='fd19420021fe04d58bfbd6043657a3d67e53acb996eb5035cba5b6873930955dd0b31fdafa80cdcf67ead516800d982c527e7911a3057352cabbc44ed467e965'/>
+        <property name='download.checksum.sha-1' value='436d9e80a6e34d9d35d804bd44b35510f16c2015'/>
+        <property name='download.checksum.sha-256' value='b19ad0eaa689f8ad5617d2f0302286f799fe4d20bcbfc4e6efc694089b6679fa'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.automation' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='46049'/>
+        <property name='download.size' value='46049'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.automation'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='07f2a5a9bbbd04701cee3a81a4e6e86dcf600fa3aef9371c262cdaf302de826926d638ff21960dd7b6495c6a5ea652bb1885ec809edaae4717f2290c829f5867'/>
+        <property name='download.checksum.sha-1' value='b58ef469231f0d377228359ea996d0e7119fe91d'/>
+        <property name='download.checksum.sha-256' value='4f00bb1b99575cd5e62a6a5d01f07aca1a0025db8de9d437e84de17710c2aabb'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.doc' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='71129'/>
+        <property name='download.size' value='71129'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.doc'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='84e30418455d45393b4d03718d2bb2246869efb40cc69a926d5b58cd9855174336c48d04a6c3c30e37c8e6069f16b63ce8884a714f13bbffca83844e33a6cbeb'/>
+        <property name='download.checksum.sha-1' value='60bc8abf9a2073ef5fa736d9230ea18caf81f853'/>
+        <property name='download.checksum.sha-256' value='1fee78c5e3f9b6ea5da006d364c04fa73a982a6b54726cec979f09b0ee403c12'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.meta.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='442557'/>
+        <property name='download.size' value='442557'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.meta.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='fd97c76f8fa0e9d7f5042d4608e2b33077105007db8b5be04672be660c3eabdcc2c89910db3cbf7af9780ea000cd94fb05d22cac61cf0e55657d3b6f853283c5'/>
+        <property name='download.checksum.sha-1' value='f165c5aa28f9066cc44183307534b76582a999bd'/>
+        <property name='download.checksum.sha-256' value='89937365e8eda2d76d193aedcf2f8215ccc94e2edb04685c5b6fe077fb1d5688'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.ui' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='259708'/>
+        <property name='download.size' value='259708'/>
+        <property name='download.checksum.sha-512' value='4dc7687ed1d988b06077f104e8a5d2a99da7f2d9379fd509f6602ffd88fccad8951d7666e0e937f4d4521210f716190dc8c96562a01db3834681685b24128702'/>
+        <property name='download.checksum.sha-1' value='d46bf494f125981c3f0e637d5c8e0a8e90796e58'/>
+        <property name='download.checksum.sha-256' value='a8b184e94b1ee1054559de6934ecfc779113133f863a0deeb2769d14b7be1f31'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.vocabulary.model' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='399860'/>
+        <property name='download.size' value='399860'/>
+        <property name='download.checksum.sha-512' value='d2f36621c3a895f720798e11aef93d08dc12edb9dc630fede5debea91568b084646b3870486824ba28b2c70aba9f3b45048853cd637089602bccae04ba146533'/>
+        <property name='download.checksum.sha-1' value='c2a755eb39601653f52ae99100b748597b47fb84'/>
+        <property name='download.checksum.sha-256' value='8030554c8e40bb4fc8320b1e7dcaff5d74ff547856a088ca2c54f51c9916e497'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.views.eclipse.diagrammer.runtime' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='2875690'/>
+        <property name='download.size' value='2875690'/>
+        <property name='download.checksum.sha-512' value='fa493e2e9d73d7f196965cfe79ef82ee5c3d1241a2b5b9f04d24f3fd068605698609060e925311bff7871f60d5223b2e3c398b45308191b66a8e0917bbc6ceb7'/>
+        <property name='download.checksum.sha-1' value='9d6e54503bc722877523da8dc89e8980a126b444'/>
+        <property name='download.checksum.sha-256' value='e316cef18de224757d1ccb0544e7374850b01aa2d2391cb6d29a866cac6a0ff5'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.poi' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='12114013'/>
+        <property name='download.size' value='12114013'/>
+        <property name='download.checksum.sha-512' value='549c4d7a9a0147dfcb019f8deeb4e7b41df3b060ad56d858ca717a9058993dcca6aa74910f0daed3980f5832ffc4257752285c0c6c6e68cf11e720f7eddf134b'/>
+        <property name='download.checksum.sha-1' value='c6a50da3b6558984fa26d2e11ea9eab2b34407f7'/>
+        <property name='download.checksum.sha-256' value='2813d6ba18db9ba82b2b58a74b418a4dc3a8800762d462f2fe01ab38e1d16404'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.ui' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='240207'/>
+        <property name='download.size' value='240207'/>
+        <property name='download.checksum.sha-512' value='34d78a07f67b216fcb70abb7fbc3937447f9db6df79ea1eedc522b29cd133b86c52facebf856deeccc16fb16e3fef5be3a10c4083a44791815325c9c56de8858'/>
+        <property name='download.checksum.sha-1' value='5b3ffc528dff1b0699c34baf845b720a3eb5def5'/>
+        <property name='download.checksum.sha-256' value='ab2306088ff77e4cdf5fb66e915bdd8d31b2efb1b3775783f826b8961f6c1a58'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.query' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='161604'/>
+        <property name='download.size' value='161604'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.query'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='90d5e100ecced31680f1a2b61c7dad93eedabafcab334d0c6139e17cd245ec5fd0f9047f636488154f553cfeea34880d772e65406b2716a2507d40faee57c41d'/>
+        <property name='download.checksum.sha-1' value='392dc3313d8046a38e54667c92b85053c5bf7b6b'/>
+        <property name='download.checksum.sha-256' value='7b1505cb7546df57e0ca5063bd1738410bdfe97c96f1f8aa942b62afbd800d8c'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.jackson' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='2195031'/>
+        <property name='download.size' value='2195031'/>
+        <property name='download.checksum.sha-512' value='abe61c78ef16b7ea4d7ecf02537f5799a5e529497ec4fdb60dbc89ee289906161d9a14b760e19ffea8109acf49c50a9be2795ccdceb61900f6d942c16eb82afb'/>
+        <property name='download.checksum.sha-1' value='16e0d905d7e9962c39017a1f9f45220280a864ec'/>
+        <property name='download.checksum.sha-256' value='6f11342b7133b0689ec25c8eacff5616c0eec961dc569dd9730026757f555b40'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.ruleflow' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='188011'/>
+        <property name='download.size' value='188011'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.ruleflow'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='7a058e21b219efbfd49cdf2ea162eae156c649e1ceb5fc9dfaa243227d7d728f3e55aaf5811ea3769610ab1d65be49b940149b1489fe8f9188b2333304cc3d64'/>
+        <property name='download.checksum.sha-1' value='c312649e3d088c50594bf1efd0ac890340dfff14'/>
+        <property name='download.checksum.sha-256' value='99c370f4343a89c0b33b98bbfdf0052f9906272270a37e9a087ca8f841a141bf'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.dom4j' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='306148'/>
+        <property name='download.size' value='306148'/>
+        <property name='download.checksum.sha-512' value='1ff13cae9e4d642394553d41d3f9f1e89600bf34a50ffa5956754ed041d66f2e0c3c5e000f7f6a598463ece277e0b0884ba3ee91264efe830cfa36d01e6ccc7a'/>
+        <property name='download.checksum.sha-1' value='9c2c62cd1d0aada08b0f7f82dabb49e52b5085fc'/>
+        <property name='download.checksum.sha-256' value='003d2075008641df6fe6e34f3a896070c3e865d6f5020aa0b2912ad21f613ce3'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.views.eclipse.utilities.runtime' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='953941'/>
+        <property name='download.size' value='953941'/>
+        <property name='download.checksum.sha-512' value='d9f9e7c6da7ea2825973d0f0e4e2388a8f0ee69f4fe7418dd751f4149d7567bf66ba49d6625377276a7042a56529e15ff35eb5bbfb58629cac6c42f08e7249a2'/>
+        <property name='download.checksum.sha-1' value='90d7120cc4e98ebf4ef126ed4e8516f06e623d0c'/>
+        <property name='download.checksum.sha-256' value='2bdb86e13418fe521c824646058b08931b11cde235677e4fcf03b25cec8e9215'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.syntacticeditor' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='171349'/>
+        <property name='download.size' value='171349'/>
+        <property name='download.checksum.sha-512' value='f02ce0d8b5006096df37ca5d5db32a08aeab84e6dcd4d644ba7b61974c50ca5c8b16a6da67de75b1ef2d90a2405e64cf37aff5e50ed8f6d714a8c53dec81035d'/>
+        <property name='download.checksum.sha-1' value='96f98d38b4d712045b5cafd60b7f07dcb6398970'/>
+        <property name='download.checksum.sha-256' value='6f747c2eb360df01af71005bdce5bf573e4eea03e28e6fc5b0cc79431669440d'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.ja' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='87032'/>
+        <property name='download.size' value='87032'/>
+        <property name='download.checksum.sha-512' value='ee2cfd62a1e9b12cf623fd42b29ecf282659ca360f74c7fc870f02728c6f57d5a8d4a869dbc4a25fdcadd117921c1238a6ab3038b4288d8e610f362aa85506a3'/>
+        <property name='download.checksum.sha-1' value='51b21ec5640699b4d9db16108d2266f06b2ff843'/>
+        <property name='download.checksum.sha-256' value='978cd84ccb62817c98e3b0533955b67acc533ca08adfd2fe5aab90c195ad7b74'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.dvs.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='903829'/>
+        <property name='download.size' value='903829'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.dvs.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='10095d2fd4c8f1f0a2c2d064454316c330d5602d7300c6d1e0881add8aa324854b4a8fffaab04bb87de8cdf97456b0f88adc83d38ae09ad1b4208e3142f55461'/>
+        <property name='download.checksum.sha-1' value='561a300bcc2bd39aaaf23dfcaad14230700181d9'/>
+        <property name='download.checksum.sha-256' value='f95c1b47815c50777bfc40ad80d516d1628718ef37c6a2b35484f0e6ee937a25'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.rve' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='231922'/>
+        <property name='download.size' value='231922'/>
+        <property name='download.checksum.sha-512' value='732703caf8edf6c434a95b919483ae92e41d2b6cb5c8b509c9ebe25c0de51aa9c5c379cc779cf6200461f8fbcf362ffefcac0c72df6dbc148752da7cd3849f30'/>
+        <property name='download.checksum.sha-1' value='1162e0bca77a0cc555b373c1dcbbb4d2a7dd66d0'/>
+        <property name='download.checksum.sha-256' value='4b1e9ff9656904dc35fdf6dc6efd3d8056a64c0fa426df6c54afad7c0beb4712'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.vocabulary.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='149084'/>
+        <property name='download.size' value='149084'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.vocabulary.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='307f6f75103985543497564f5540d8bcf6c78f8f0ad5f35a38e8a373700a699689ec656ed49e669259946f0a25d5c050c1aa588f79dd1dd58aff39099daaa0cc'/>
+        <property name='download.checksum.sha-1' value='6fc16634890ae339f6e53bfc8aa3024f349eac11'/>
+        <property name='download.checksum.sha-256' value='cf8c335840668b0fb42302c18850e5774cb7756d2f0bfc19689865dfe5c5bda9'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.reporting' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='108691'/>
+        <property name='download.size' value='108691'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.reporting'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='df8a88845c68d8e3cdd6736a844d8361d5fce4e17c7318daaeb912dac981573ec18065f0aef5489ada97fe023612dbdd82513640224efd6df0f083b4493004c8'/>
+        <property name='download.checksum.sha-1' value='352689c3e079a80b09b5ef524a640b3003648f4b'/>
+        <property name='download.checksum.sha-256' value='90b12c71769418247365518edd49802111106271abff93d962adcc2fb0359be6'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.decisionservice' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='197033'/>
+        <property name='download.size' value='197033'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.decisionservice'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='d98ecf91fd1acd5550d744813387e1e97ab69c1fca2260b24060d5db0ba014fc7ce7f9775b15f4212731c9c5fe5dcd99939d94410370a863c53866c7f0d041cc'/>
+        <property name='download.checksum.sha-1' value='0163a9e44fec63ed97376aac4f1fdf816de27306'/>
+        <property name='download.checksum.sha-256' value='c86c9a520645115abb79fb52876f588fec3a07bb579695f9006ab2695666d10e'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.args4j' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='40933'/>
+        <property name='download.size' value='40933'/>
+        <property name='download.checksum.sha-512' value='d6b6f385b281731a37dd643070aaec6ad20d8ad33849f9ba848cbc8b29b7e6e7df34d54ed668cfe86fb9610f54cc532a0380cd45d4d458970498fcd90a4b2094'/>
+        <property name='download.checksum.sha-1' value='9d374872ba5f15378b848053657f85304faede72'/>
+        <property name='download.checksum.sha-256' value='9cb0df4dfab7c3f76ff40276789bcdd97fa67ea1d0f913c03a1521703da74830'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.decisionservice.bundle' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='380882'/>
+        <property name='download.size' value='380882'/>
+        <property name='download.checksum.sha-512' value='b28705013361b64497c36335124af69fb0a5f1c62e6a9cbf8f86c76dd32e1be509f0da343b4b57158b9373ffb6fc59558e011d0c17e1dd6f3130431dc215a576'/>
+        <property name='download.checksum.sha-1' value='f1591a943da6aadbae77c172323315c0348209b0'/>
+        <property name='download.checksum.sha-256' value='e7cfbfbd980b2410ea1ede65a53c8d1458b7ac560859ba27aef755187f6ab146'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.launching' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='155585'/>
+        <property name='download.size' value='155585'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.launching'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='4372b01f6a859de6ccdc4ec597043f556f5aaab2fdb0a202b352ec8735e571c3a510557bdade0c2517b97f1820c5321ab24f6c9118433d6cfd46b7d6247ccc6f'/>
+        <property name='download.checksum.sha-1' value='2bd45fa1e78e586e578541b4d663a6618d05f051'/>
+        <property name='download.checksum.sha-256' value='573d6e34c8dc1bd51e9261050dfd5946d7c93e24ba9106a2acf5e1f23c5914e6'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.bomupdate' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='148187'/>
+        <property name='download.size' value='148187'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.bomupdate'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='1227a4fd784d0541374f08f1c64d2d17ad453abc104f65f4cf363b980514e5ec8bef8266269fc02ba5c3058d02b44bae71f29858931ffc557f8876edb793bcf2'/>
+        <property name='download.checksum.sha-1' value='7fe7b92b12b87b8d4dae4c0fad4f74e1a6b0bc0e'/>
+        <property name='download.checksum.sha-256' value='b5d33a8681745309b9a3cab9f2461cd978d2113731e9d9449b1c818dcbd10a9e'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='1316116'/>
+        <property name='download.size' value='1316116'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='f062b27d3e096399129bb754d9e07cf5cdbe748ab41c31e9a18d37a29fbd63c4f0b3febc332a1901efcf05eb45eb43a54920bcab95f5c45eb0ccfec982708ef8'/>
+        <property name='download.checksum.sha-1' value='a782fff661f8369b1bcc0518933769f3c131239d'/>
+        <property name='download.checksum.sha-256' value='9ec0dd3b6bf1d96f404e2701ad9c15b8a7bd7f50bcbfdc3d740430479c5fc12d'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.ui.opensource' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='116500'/>
+        <property name='download.size' value='116500'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.ui.opensource'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='cb42c6abcf3f1ff104478ef1b7374a1a0a1ec18c375b6ac92d897d66b341d4d076abe694a605335e14ffd31ace4609d68ee5c450eabdc987fd73048d3287d49f'/>
+        <property name='download.checksum.sha-1' value='3667c01eb09aa9c67be3a784ec4c7c1b59b463ab'/>
+        <property name='download.checksum.sha-256' value='130d1c923113be9bdf32fe7867dbd62d4d67be494ce7c4d981edbc9d2c8031f4'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.iw' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='91515'/>
+        <property name='download.size' value='91515'/>
+        <property name='download.checksum.sha-512' value='77704d3462ca33d4a317f1dc19d2a927d01299ee4f3d5cefcea2da917e53c7cd115b7c6e0f20c2c75457012562931b216ab877909ed9b63698604c99b8b0b268'/>
+        <property name='download.checksum.sha-1' value='24860aff23ddb2d00cb87133592cbc2c92e5cbd3'/>
+        <property name='download.checksum.sha-256' value='a00022d517bef2e4a7aa01f1f71d4b2fd6648bdf587469c790f29f833eae1687'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.bom' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='147873'/>
+        <property name='download.size' value='147873'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.bom'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='1aa69d875de0790fa02b6a93e4e0583b712a58ddc30b3308858131cdc0822a36c3eaca6485b596a20ca07bc83833da2555991d30d864b3ba4e456ddd151995ca'/>
+        <property name='download.checksum.sha-1' value='f742c9cfa5d8c224dcbd2d0bd27cfb72f937b835'/>
+        <property name='download.checksum.sha-256' value='cfadb1d16f780c7bffccda08aef3c27d9dd8937aaa9222ccf7c660b419276ebc'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.rf.bundle' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='479640'/>
+        <property name='download.size' value='479640'/>
+        <property name='download.checksum.sha-512' value='076a098a3d4b85c9b7a48e837899208e81d7000396f4fa481534f18212727e6cd6ce24804f08065499fd658621b73fee0b0fb603f5fb4ae2731c4dd47f592d1b'/>
+        <property name='download.checksum.sha-1' value='e245cf98b3a609fdf64c459aaf647ddc814e60ad'/>
+        <property name='download.checksum.sha-256' value='b87a4871556b79300c5d16adc430f5cc7e63076b2e28b428e59dcf39161cc5bb'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.language.shared' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='36807'/>
+        <property name='download.size' value='36807'/>
+        <property name='download.checksum.sha-512' value='b0df55eeec1e6e2c7b3a7a153044c939dc8f4475c6f045c5ab013f95201f420437c8fb18caf0fddf86e71b684c522e3274397c469d6469185b2dff8029a7463b'/>
+        <property name='download.checksum.sha-1' value='f48ae7b76ab1525411565ec281d61bd6162a0d94'/>
+        <property name='download.checksum.sha-256' value='2fb68b70923b6b0977a2422d4505f07f0ea09f8703c5f2b2cac490cc98c02a80'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.debug.ui.opensource' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='19121'/>
+        <property name='download.size' value='19121'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.debug.ui.opensource'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='6ec6100c294610ec121c05db53820a61269e767dfeb8362ccf9a76f8623657449b3c723cc74ab14f375c90f334773acfbd63bba0755cf878cdc45c35856f85a1'/>
+        <property name='download.checksum.sha-1' value='5aa3cfb7e93c0dabdfde013d7aa54131a0a0553c'/>
+        <property name='download.checksum.sha-256' value='e5ed6cfa006d6a3b1cc92e281bb4503eb93f01164db90ade136180cd345128d0'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.brleditor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='601100'/>
+        <property name='download.size' value='601100'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.brleditor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='2e4a2eee6cdbe248b22520e64a364d8be5181883fe9d2588f66f75a3187bd4e0a6b47df40a07e1e488bfc1b151f77ada6a7b7206a85c0eb00dc596c4fa863c4e'/>
+        <property name='download.checksum.sha-1' value='fc73154aff8b67bd43dfa623f154dc8f12fb555a'/>
+        <property name='download.checksum.sha-256' value='fdbe9fa8c66bd1771f4e3c1b84c69d52196c1e5c0b3081b823b6891d125ad9f2'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.commonbrm.model' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='357216'/>
+        <property name='download.size' value='357216'/>
+        <property name='download.checksum.sha-512' value='17457571b098a2e6ad9654f8a5e84d483ac684c13d0d94e7507c7a885e2cb8218eb9487e142e0c4716eac8c9eadcb836684b0a1d2356859ecccbb9e576e805a9'/>
+        <property name='download.checksum.sha-1' value='c4c24d0d194347a3fc10416f345c46b3f67deac0'/>
+        <property name='download.checksum.sha-256' value='046b5b48d5f019e0606a30eac2a0183cf6f6446900f08afce4e2eb08285f828b'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.debug' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='117175'/>
+        <property name='download.size' value='117175'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.debug'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='c12cd4c0f685e456deb21361a7599b406d484a9ca4ef5812f62624e7b7a997a1bd942c4849baa3c670cc0ab754de0fa728638c2160325e4fca31a3d8b100c3d3'/>
+        <property name='download.checksum.sha-1' value='6da6fd4c0d8a6c6fe1161d1b6ba21e58cb60f2a1'/>
+        <property name='download.checksum.sha-256' value='1559d434f17cc3dc9c93474c9a79cd890127aa9289beee70a03937953bfedb14'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.ruleflow' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='424839'/>
+        <property name='download.size' value='424839'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.ruleflow'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='599443bd337c285ba838f3e715c7ffc70e5d13d1c9683f409897b4904b51c362203537978bd67f7119eeb5380e8ff7d4e45227ba63c5d3dca90e2f5020fa691d'/>
+        <property name='download.checksum.sha-1' value='ac6c3d6d0a3713b3ae9963a5ed8f26bf9d11bc2f'/>
+        <property name='download.checksum.sha-256' value='32c03c325cd7b0fa4ee84398023db4f73dcc8bc553e3d567e868f652254dc27d'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.bdsl.viewer' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='361746'/>
+        <property name='download.size' value='361746'/>
+        <property name='download.checksum.sha-512' value='3e4da4414faeea633d4a17740f0751d8be250270bee89c5bc7d93eaab5d4ee8e4930c879e525f8097e7dc32c640271d6e413eaa7197849da01e2da033e15fb33'/>
+        <property name='download.checksum.sha-1' value='ee45b92089f8f28099c9b49b6f16a2252c940b17'/>
+        <property name='download.checksum.sha-256' value='2a3223c3b5d825046226c942969fef9f91830df450c58508f8154eef163538eb'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.testing' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='470322'/>
+        <property name='download.size' value='470322'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.testing'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='bcfc8401b0032b0a93a6f445e12e3e56c02bfc28fed42b46160ebc97bd111f5eabc699f1bb3b83d25cd4a262f56b9dbfc2e8672c468d4b3ca0156d0f7f704aba'/>
+        <property name='download.checksum.sha-1' value='61c6607849a86b4fb21ad36ddcc93b354d605472'/>
+        <property name='download.checksum.sha-256' value='2125ac93e78027a395cc29eecd26e72254cf3432d07a1871ae255c9970b2e906'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.irleditor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='345868'/>
+        <property name='download.size' value='345868'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.irleditor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='395ea1eb238ec8a66306a6f9358455aaf78e56a5b4db62d64b3fcb6d111dc343003a961914523f71dd545a72b01e59ca0aef3401a821e6f4f5f7dcb520f0b1fc'/>
+        <property name='download.checksum.sha-1' value='7b66058b08756890ed23e0f5c3a67b465bb7dd93'/>
+        <property name='download.checksum.sha-256' value='c550bb5ef42b3b7510e32caf0125a730c3ae043bdbacf59c3de48e364e0a0451'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.bdsl.runtime.eclipse' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='21884'/>
+        <property name='download.size' value='21884'/>
+        <property name='download.checksum.sha-512' value='7aa448aec6b333502ce9dcd669b92fa914b6c9eb568bc1b40debffd68fe97834e4c2ec8b53ad858d6c09531975984f515470dd058a68b3c6588b5d9ef74629a3'/>
+        <property name='download.checksum.sha-1' value='f1cf0c4cd7e330f8adbdb096468e87e0247803e7'/>
+        <property name='download.checksum.sha-256' value='d79fe9ba5a7d537d9814b23daae257d1860409299ded125fcf072cab5653739a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.shared' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='345043'/>
+        <property name='download.size' value='345043'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.shared'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='7e8bf2076acdd4352801e7296e7ec5fa304dbe48b32701403a8398d42df540f20c788d551a6555d0ccf9c9d4e02f41e68ba71d96dc713b7a850c7428ebda9aff'/>
+        <property name='download.checksum.sha-1' value='e997cce1d285218e292cdf5c5660a856f40acf78'/>
+        <property name='download.checksum.sha-256' value='7d7f9d546992f2ecaa45688c6a2f9a964e06f81817aea665a3d90f6cbafa9602'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.zh_TW' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='83300'/>
+        <property name='download.size' value='83300'/>
+        <property name='download.checksum.sha-512' value='5daae3c5f621df5df05982db1de56fc5c0896dbc865c6876560cd7fd3ccb73282d7d8bf83b060c7f7bb1799eedb06eb947330c362d9e92e1b7766d6633df5024'/>
+        <property name='download.checksum.sha-1' value='37fda6bb0ccd5deb074e203dda6bfd39c24e811b'/>
+        <property name='download.checksum.sha-256' value='d9199b5ff0aec099c91477c1f4b3d127764048e640c45c93764e8571d9f08c48'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.slf4j' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='51023'/>
+        <property name='download.size' value='51023'/>
+        <property name='download.checksum.sha-512' value='7d929d9a7aa10629051663b1392f8abbb95ee75e27a969045007a316a232474ffb81eb21427fd1f39dd2277f9cd02a7e7ecd46108fe5f1830bba302301c336e5'/>
+        <property name='download.checksum.sha-1' value='a475dd55e29e21e729bf27862c662847445e68f5'/>
+        <property name='download.checksum.sha-256' value='87e8e7cb6d1869d00fe5c3c807fdd337434a02d7108e4d2f3bc3faae9213c58e'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.dtableeditor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='181260'/>
+        <property name='download.size' value='181260'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.dtableeditor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='e8256ff3e2e2bb7c3cc7fba85ca51c7abb61bd9aa13daea4a8a1449dea90bd17ff32056c04eeedfe0fcec0812e824529c52293ff44fd455b38d3ebd2bb31ac84'/>
+        <property name='download.checksum.sha-1' value='aceada65842ded81a4f6e1441c7561aebf15c408'/>
+        <property name='download.checksum.sha-256' value='64c10dc25bb301a70e6723dad0ad5fc5cbd94a5c7d5fd6b38d5ef1acb6dea0a5'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.bal' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='121899'/>
+        <property name='download.size' value='121899'/>
+        <property name='download.checksum.sha-512' value='dbf55cb738f870be0aeada3288e7b242a2670c1d3912d75fe946523fb2b2398c0d3db03293e8042e2f7027c41933ea6c90c2548e22fc454e9a354ef44a78c716'/>
+        <property name='download.checksum.sha-1' value='0a48755219891bcc557b90b330805205fcc0d2e8'/>
+        <property name='download.checksum.sha-256' value='dbcdbb457d412f59f910c8b4325d9df155754df92f1ba6eff30305e5ee66e3a0'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.engine' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='14849192'/>
+        <property name='download.size' value='14849192'/>
+        <property name='download.checksum.sha-512' value='22825a5946f10cfe58f8bbf38e363d9583efee4fb41a6b721c91d84cd6b4010378bb992a12c40c61e57605fd678863153af93132e591e7fe716dcad226616260'/>
+        <property name='download.checksum.sha-1' value='0ce61da1700879f9590484e54d95a6d246f0d6e6'/>
+        <property name='download.checksum.sha-256' value='5d4aa007e72e27f8201279dc2a4bf31e37a4ed63729e77948b2f5a11b7729dcf'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.bql' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='126186'/>
+        <property name='download.size' value='126186'/>
+        <property name='download.checksum.sha-512' value='813084370a36cd7bfdaf8cda58ca3ef5c8fa31aec5d3e0fa033532925e350d711f70f9ebff7251d8bd2ea69c0652c8be77bad2e0003c8d290f6426feae3f4528'/>
+        <property name='download.checksum.sha-1' value='6512fbbf0b7cbc42422127acc7135c443485d35b'/>
+        <property name='download.checksum.sha-256' value='31064747dcc42df855e17f0e184b4ac07de831fc588d257d8416e27e7b6940ba'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.dt' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='268229'/>
+        <property name='download.size' value='268229'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.dt'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='0df0488342b314c0b57a6ca64f76cd1ad0ac534becb1baf65c8e009749993e8b639b802059b864c4a4fe8a84841fd58691cbf6bcd118f13df8bda0048f61986c'/>
+        <property name='download.checksum.sha-1' value='8dc7d764b880f5d2f35f820dab804dbb4cb7278e'/>
+        <property name='download.checksum.sha-256' value='0e4648701f45515d640abcedf54d6d392b315dc0b3fd705c125731ba16f5f724'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.ui.ruleprojecttemplates' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='71557'/>
+        <property name='download.size' value='71557'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.ui.ruleprojecttemplates'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='b1cc3009dbf1ab1d632e71c875d42a861dbf572298caab148ecc605fe8eb43b8065b50f41261ac414f06259f9ef16f36df28d0080eba0db3a705b2d535599316'/>
+        <property name='download.checksum.sha-1' value='450c549e2c9712195bf623bf50060fc7ef37be2e'/>
+        <property name='download.checksum.sha-256' value='acaf20bc2c2b2f19c791d7165c95afc19444aa81f5059b1d426704f610a4d144'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.vocabulary' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='74386'/>
+        <property name='download.size' value='74386'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.vocabulary'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='f106808eb9f45f097f642c22fb8f52f6ed6c9971009321192d7b75884ed55afa443ba8e4355cba31c5a34560f21381a63e8f54a1e958ff76eedf8b16f2314883'/>
+        <property name='download.checksum.sha-1' value='1110729903cc26c1710c408f2cc43afee8c58d27'/>
+        <property name='download.checksum.sha-256' value='17cc4255c50db2fff86f976f1f19a9cb5e282b0bfc1438002751ded58bf8675f'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.pt' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='73424'/>
+        <property name='download.size' value='73424'/>
+        <property name='download.checksum.sha-512' value='21edbd36c58e3d6e1ffad2b81654109bc4a7f4eeb3eeedb8e9f36f5d8c0330532aa56c7345bb2bd15bfad44787c341bdc4b3560b23df2f6502a6aab5cb5f44ba'/>
+        <property name='download.checksum.sha-1' value='8b4cadeea9ef6ff24ccaf602eb5e90923e0cc5e1'/>
+        <property name='download.checksum.sha-256' value='ebf24349c82fb41fdf1061f5902032d9eacbd8f8e67d23dbf9579df06dab5736'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.bom.wizards' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='213725'/>
+        <property name='download.size' value='213725'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.bom.wizards'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='ff0c3ff4b375c036d381e7e583fdd1534722174e36b58da9021797165f0b785a088e0b90e5c06af74971a0b283a9b23dc788807bf2f496fbb5c4d2008aa7a53e'/>
+        <property name='download.checksum.sha-1' value='41f5dbe71b5b3a80eb64115e82c12adac6fd4a8b'/>
+        <property name='download.checksum.sha-256' value='c2cfeb8a79dfdb2541a3ab8e1a528c6ca197f42885ab99b0dd199c25a6e0e99d'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.model.decisionservice' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='196687'/>
+        <property name='download.size' value='196687'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.model.decisionservice'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='4be6028ede533cad3b8d6bb3c937c8432aa9652651b77e42f86478565b9b009eadda5bfbc799797c2b01f8c60eab4301de8795770b52959fe94e4687a852a3a2'/>
+        <property name='download.checksum.sha-1' value='86372fe6235274586cd20e15b8854466420f0aac'/>
+        <property name='download.checksum.sha-256' value='07402202b65ba5f87404d41850bb67766ffa760279b94222e99d8d089cc0c9cf'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.xmlbeans' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='2199376'/>
+        <property name='download.size' value='2199376'/>
+        <property name='download.checksum.sha-512' value='b8b751103059b58140003fb192ce4db1797b339aff6c07a61b890f502d9ea49edb7411ad5222815cd59ef86a943cb9af3bca6163d6d2f975ca423d404b45d484'/>
+        <property name='download.checksum.sha-1' value='9da2d030ad843fdbcce53297a80f3c56aa487ff9'/>
+        <property name='download.checksum.sha-256' value='f18208f34d9e7b1b7a6b854c63706dfd5021c925fda7f5303a437398d8c8f3cb'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='2260212'/>
+        <property name='download.size' value='2260212'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='47d07882db609405ab0e8c19765c30dcbf26d5705308460a2255276e7cdb3761576017e4d3a1c683bad7165c1a3ad26232835fd104647871077e7c1d22768cd7'/>
+        <property name='download.checksum.sha-1' value='4a25c1fd7aa005d02e1c9b4c9476bbc671a848cd'/>
+        <property name='download.checksum.sha-256' value='f26ea7760b195d713099a954d1ecbada6400978a30092deb36c345a4d9be8c95'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.queryeditor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='186319'/>
+        <property name='download.size' value='186319'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.queryeditor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='4cf984fc647125daef1e98826f43f7b508d492a8e576c18bc6522414c17e323d5a7e4fd3a375c67e260a2d564321ba0e7268c1d55b9ab6ef9099fc369f32b681'/>
+        <property name='download.checksum.sha-1' value='fe61121fbee7f447a244bfde07549791a69a4425'/>
+        <property name='download.checksum.sha-256' value='97e8929ed0de99538c2c1a19768eb81733c2cbc4b45a84a12289fd619c74b6a5'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.rhino' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='677636'/>
+        <property name='download.size' value='677636'/>
+        <property name='download.checksum.sha-512' value='8ee960fab867d4d4ca0ddddc35221e4db2ec03364f2c9f4ea470e05032208f727bc252c8eeac4bfaf7c65e5c3aa445db7b0aed5304b3ec02edb1f8cbf311214c'/>
+        <property name='download.checksum.sha-1' value='d59658a068c6a97ac38556494bb115de9d7222d4'/>
+        <property name='download.checksum.sha-256' value='43907931021e070a28ce76523117d7f1db61a367917c50a84acdfab22ecd9914'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.infocenter' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='25649'/>
+        <property name='download.size' value='25649'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.infocenter'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='5f9e521ecc5eed2776e87e673d27de3e0cc1f0458a9594f9a18f9d27e38226ea86ebb433b9dadb1aee6bd734788af2ea0b412e7f890c99f4f027f88b469cfffd'/>
+        <property name='download.checksum.sha-1' value='9f5d7d61a4e371e7c6e9074dab030a6db52b752f'/>
+        <property name='download.checksum.sha-256' value='8c3ec208f29dd25f80395cf5598e470b7587de62883a9d48fcd43f7d8a7c13d3'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.diagram' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='32068'/>
+        <property name='download.size' value='32068'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.diagram'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='df9c8045d01073c73815ea7749cfe0235182ade86f37d440feac6ff99001b1e0c5e12c0a45c203c1a6732f100118254e8222489d33372847b3c123333fb3bfca'/>
+        <property name='download.checksum.sha-1' value='70f98db095ee2c92721cb34119231f3355bb06cc'/>
+        <property name='download.checksum.sha-256' value='c02b6af166b3d9715bf929cd31b1b029300d59a98e2ed33ec462f9094c820726'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.projectmap' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='113505'/>
+        <property name='download.size' value='113505'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.projectmap'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='edb5d99cecd55198166ebfe9ca6edb415c6df4a61cadaa675374d386a92a8928963294233ff222086c1cb63f19b89002d8424356500b9396ddc720acda2893b4'/>
+        <property name='download.checksum.sha-1' value='13c42de7e53a64319ca1156d9b7489ec66e4e9b0'/>
+        <property name='download.checksum.sha-256' value='5414bd1f7e41ae02a17947cef262a8dc08c2b6fa5818f1c7434e4965d2aa6d82'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.vocabulary.bom.editor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='324253'/>
+        <property name='download.size' value='324253'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.vocabulary.bom.editor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='37e23d23055682e7b5bf6c57e9ed13ae5c73bed2c948381a6dec679218eed7c9e8647b935ab881b07970480e81ae7c0cdd9912f65795c68bae9b2915017defee'/>
+        <property name='download.checksum.sha-1' value='545fd3e5657ef043082f966f70f29d5866e2d794'/>
+        <property name='download.checksum.sha-256' value='6e743aa217c2a6029176fee8b7af53e5f523fc5b79a923ed15bdda4abf008c7e'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.sv' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='51497'/>
+        <property name='download.size' value='51497'/>
+        <property name='download.checksum.sha-512' value='0269a2247ded284d6fb9f8391385908a45e11b56e9dfdc5dabcc68c1ce7f74ad94f72f50250238529e95037b042166212ca4ed81df447749ef606c984b95310a'/>
+        <property name='download.checksum.sha-1' value='050c814950c7aa4c7034765746800d294b0285be'/>
+        <property name='download.checksum.sha-256' value='131abc2dd78b6a8085b7c2c36d73674c7a7c3f7002fce5827e718615acc43f61'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.debug.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='379767'/>
+        <property name='download.size' value='379767'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.debug.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='b9447121ae664f51a1ddb2640730c64d7fae4df3ef3bebe7f41baaea2f49bd363f30c76b929d02d174933cc1e1f665d949d813f999ec66e6ccb1e8fa6be61fc5'/>
+        <property name='download.checksum.sha-1' value='0e412a2f89f9f2159b4fd826cc8f0d801eb9e1d4'/>
+        <property name='download.checksum.sha-256' value='1406d5d69618b972494a865ebfc5b7892ff2cc1dd105ee7c6fd4bb0d1fa0406a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.apache.commons.httpclient' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='1319656'/>
+        <property name='download.size' value='1319656'/>
+        <property name='download.checksum.sha-512' value='4d0167caca98c1beee8c94da1c3a0f2b64b8e119c09556f9da4f8e8b383e4e77d2c9d2e27a4321ac9806b048c1968dd2c85200090b67303bb8c3e1cb7662302a'/>
+        <property name='download.checksum.sha-1' value='7e9a7ddfb0a34e22d529edd206f335d871e5f0ad'/>
+        <property name='download.checksum.sha-256' value='34e9d228932f68cfa777a5384cf7430a7823048982280d9cc22029e27519bee9'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.bom' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='268195'/>
+        <property name='download.size' value='268195'/>
+        <property name='download.checksum.sha-512' value='b38d720e1321c386c5c09b4dd6887e94e3abd378ce9c79b994e501613289c6abaa6e8d0d9818c03b6f2a7023b2eeef5a228e9cad38b9c3ef9d7c72a8673e2fac'/>
+        <property name='download.checksum.sha-1' value='f9ad661178f191decabe058529dc2314d74ce413'/>
+        <property name='download.checksum.sha-256' value='f6b68f71befe81205842a34d439141cacbdd5c84c14c455dbfb95d81bdb232ea'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.editor.technical' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='119680'/>
+        <property name='download.size' value='119680'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.editor.technical'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='e63c8bb97cfd85a2081ec741acddb75269b23c0032f45bac4ee64cd999d2f5631b063fc5cc4734a5449bc1f42ca3433d7e2b76453d32a1d34f9792dd0bdd9d2c'/>
+        <property name='download.checksum.sha-1' value='e03f148897da29b53f709e3008ba8d91f15d97ad'/>
+        <property name='download.checksum.sha-256' value='d16e260487067df6cc484c3a7bf25f59eddb0e8b7a63d4383ca3a9cc98a0199a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.brm' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='11687'/>
+        <property name='download.size' value='11687'/>
+        <property name='download.checksum.sha-512' value='8e3c04edf0eddc4ac7c05a4712db7a272bbeaeca86e5c97885fe8e1d83dd43fd026d4171465d493e00419b9850a4e35a5765a46b8b69e355553806cd4945410f'/>
+        <property name='download.checksum.sha-1' value='e02de173228344e9da8e6da83ba28b5574012f2e'/>
+        <property name='download.checksum.sha-256' value='57e1a45d411e192e866d2abeb94d472c96ce072d27bd1696ca123dff5e7de0cf'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.bom.editor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='626871'/>
+        <property name='download.size' value='626871'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.bom.editor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='bc4ecf087db9a614f7bcdff55c5361244cb500a1b14cf9cc80ca9fd926da9aa10f1e7d9fedea12dc77c686b7bbc1c5812790e52c334f5e492ed6023d65562a05'/>
+        <property name='download.checksum.sha-1' value='6e47393f451c6ceff8be3b023b7f35886aeb8941'/>
+        <property name='download.checksum.sha-256' value='8a441bd17ae728c4d4171945f697488081f6e287a412da2c258a9f3bc604a9a0'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.apache.commons.logging' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='51635'/>
+        <property name='download.size' value='51635'/>
+        <property name='download.checksum.sha-512' value='5960a33c3d1be0324543f130cf9807ae5f6c3f25655f7a631a722e6b53b4e4aaafcce7b25fc95b9b20a18840f96ad05daf5d34288af86625275a6ef909621c51'/>
+        <property name='download.checksum.sha-1' value='814ae31b54f9c7f3eff52e4abadb9392ed4c6d70'/>
+        <property name='download.checksum.sha-256' value='778961f98337cdea48793d25580f944e7be8946837eb5f2d41b535f6123b4c20'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.commonbrm.extension' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='194805'/>
+        <property name='download.size' value='194805'/>
+        <property name='download.checksum.sha-512' value='dfa053fee72e0bd700b4dc01e89a0fc01f2caf37a664bcabda5edb4cd542f3bb02fbb2010ee56ef681994726136c321a6d498696c5c29f47ad483b40f920f306'/>
+        <property name='download.checksum.sha-1' value='02d6bb72cdfdbc81975b655ed994867fa59d8dcf'/>
+        <property name='download.checksum.sha-256' value='4fcdc7fe2a686d6e2f8f80fe0919e5e24acd52a6169151a7ad85d587f6e29d41'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.bdsl.editor' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='172177'/>
+        <property name='download.size' value='172177'/>
+        <property name='download.checksum.sha-512' value='cb4a4288e087e602d9c078163df29b51cecd905924d79c9b0219fc97ff9d5d30ed9c523af9f96e8ddd442ac56c5bdb8adb7a291bf3beb51fc728eb08cf0a9024'/>
+        <property name='download.checksum.sha-1' value='e70d6f24dffcc188672a3f01eaa49a7d8bb7a4e8'/>
+        <property name='download.checksum.sha-256' value='132ff9c53717a02d799331456289bf825585aac842250dd68ed6412e557dd305'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.rve' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='202182'/>
+        <property name='download.size' value='202182'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.rve'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='03c28dffcd954f2e6179e7f9eb57b3d65ec2820a4e69e5965950676f5461857ac5a2604fb3e6aa65670138bbcac8341b9025c465c493b1bf00e065699f3f358d'/>
+        <property name='download.checksum.sha-1' value='5b6311a97e98914c0ddb677914f2309bd7b9a8f3'/>
+        <property name='download.checksum.sha-256' value='4429924ecf232278853e7e11b1769d646d25e7ae4d45c2c98b7d7a9747792118'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.editor.function' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='31068'/>
+        <property name='download.size' value='31068'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.editor.function'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='dcad963d0d7edf9cad723e3c0b6646cc64ce52e70b95a838bc0ce076c7b813369f225b071c34ae56689949b49f76b17c235bc20981250adb97ecd0513aaf88c7'/>
+        <property name='download.checksum.sha-1' value='3e16c517a828e0e768abafd0bbb60826990afcff'/>
+        <property name='download.checksum.sha-256' value='e9f20407913585ed2e36973e1923662ca30125afbed65cfbd7c55d416bf34790'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.parsing' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='706645'/>
+        <property name='download.size' value='706645'/>
+        <property name='download.checksum.sha-512' value='c582636e04a64d06673fefa4233923041a44386e92755470e0985aeb34c4f6836c4f8985c866b7ede9dcc36d631f70a5e239df1d186c8a744f816b03ac771eb1'/>
+        <property name='download.checksum.sha-1' value='9faa154432e4ede640d4d89dc1b55857f4458a55'/>
+        <property name='download.checksum.sha-256' value='2e471aa83f93ac72e2d472b6ff4a29883f460ab27b7ddd779cca64c8b1110d3a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.jaxb2' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='1371045'/>
+        <property name='download.size' value='1371045'/>
+        <property name='download.checksum.sha-512' value='31bb1899868762bb4f3915ce90afaddefc0a936b443fd0d8ea9cafdce4c4fa9e1db06aaa4ba85155ee4a5f867b070c42eff438deb00c76c54c95f39f8592c6b7'/>
+        <property name='download.checksum.sha-1' value='8a3e6421d099c6be78203621711f9ec58e0a63f9'/>
+        <property name='download.checksum.sha-256' value='417265c176bce0e767a5a2d6a4ae17c4ee6b881a84675f0f576fde330a189bea'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.dt.bundle' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='2209673'/>
+        <property name='download.size' value='2209673'/>
+        <property name='download.checksum.sha-512' value='0185544edec5ca3f183b0a223a1107e38193701a4fd5ae338dd46836c22a80d67ed8fc32e8109922a2e9711d120f9482af08e2b81a02bdaefd37ad0aa0e272a5'/>
+        <property name='download.checksum.sha-1' value='8684a79e1012b1f4cf93112c45d6dccbaf626567'/>
+        <property name='download.checksum.sha-256' value='085f668cb9d658a7367a64887b2ebee9a25f77123fc2325272fab42337418a7c'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.dtr' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='2124497'/>
+        <property name='download.size' value='2124497'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.dtr'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='1dbf83f5d03a07d19989a23e3b1e5f87357891e71e5fe32ef2cca4c9207d34e62611f834ebc9a2aada5307107d83c7927f04e58967da378d823a4ce7d602dc60'/>
+        <property name='download.checksum.sha-1' value='5c3118cbb6827e0af5f90e6a349cf42c2b905d72'/>
+        <property name='download.checksum.sha-256' value='9f165d992003ca6b7851458c95bbfa8cf772f37feb2a86d30cf35e888b3bf4cc'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.de' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='82868'/>
+        <property name='download.size' value='82868'/>
+        <property name='download.checksum.sha-512' value='9765508155df31f30ade006da39ab97ea31614294446234b9b17978b80a73e0c359ca11c13c043b793ac937f548aecf08b67cf34d0762111bff7683636db7451'/>
+        <property name='download.checksum.sha-1' value='aee50d3286d100f03223bab692de8562967afb5c'/>
+        <property name='download.checksum.sha-256' value='3a57668f47747bac9e1092e98a8da6a703b988eb3becf5674f8fd010672df8e7'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.bdsl.runtime' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='150918'/>
+        <property name='download.size' value='150918'/>
+        <property name='download.checksum.sha-512' value='b368c031741ecf1f56024b0789d5c56189ef6f7c306a285d8a98b23fd9177aaff83f8717a93144ac94cd678ecebd37ace517e11c8b99fb06a25288a1b2b2e818'/>
+        <property name='download.checksum.sha-1' value='444f8ccfefca6d7cccfa3c16b7bfb1b40e22cd4c'/>
+        <property name='download.checksum.sha-256' value='2a2436633144ad85ccf279519fe6623cb5b8e6292258bb2e61a2103de9944a21'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.ru' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='72232'/>
+        <property name='download.size' value='72232'/>
+        <property name='download.checksum.sha-512' value='4dac9f4a9cb040075657eecddc6b42cb8b74dcbecd42d73f39003f18120033a09baa671ffb2a9682063bf2987597f530fcae7ffb7d357688ac010d3df6c34dcd'/>
+        <property name='download.checksum.sha-1' value='c1262da1a06c51e056b98c9c9da954ca00bae3d9'/>
+        <property name='download.checksum.sha-256' value='8b50b97c53fb1146e4ef7728f15d0968dd31e0a0e880053a5ba3e033089f7ed1'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.pl' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='69491'/>
+        <property name='download.size' value='69491'/>
+        <property name='download.checksum.sha-512' value='935ff4c97e14ee473a81e48a115c16251a0ebe1f8802e1be1a330fc7fa0cc39e3a268e70d2f0a5a18f44decd916806d7ab7128dac26e88a9a0b11342aab953b9'/>
+        <property name='download.checksum.sha-1' value='6bcd85a3c998eaa1247b2cf368ac2f95897dacb2'/>
+        <property name='download.checksum.sha-256' value='6b51a02f0f018c67edfd122bd00eba7dd83e66105a296c190ec7b15ffcf0e0e7'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.xalan' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='3508176'/>
+        <property name='download.size' value='3508176'/>
+        <property name='download.checksum.sha-512' value='aca05012a504915963738bf79bb577bbef291418e5d460efff020be37566f4efb27db6944257928f01fe1b7c9d6895a5704a6cedeecb8af27508ce30ef658261'/>
+        <property name='download.checksum.sha-1' value='58e1081069279657c6af13612929f903827bfb88'/>
+        <property name='download.checksum.sha-256' value='74e9e0e7a855307be9483455c83bc2aab326174118de3069912c0caf98b34d57'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.ar' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='72861'/>
+        <property name='download.size' value='72861'/>
+        <property name='download.checksum.sha-512' value='cc2e0284c29ea97e04ce6ef6889003a58482d743812b8214607fed96affa5c2d2f217b7ac78c75a5a5ee739c584cf582de1e7b79949d0048bf80fd589353d696'/>
+        <property name='download.checksum.sha-1' value='8f86e50ea857da29fb25e6f1106c036d54487e66'/>
+        <property name='download.checksum.sha-256' value='e50c37048ebe1be1974bf91c05c9b72aa49cdb76980e9b25c3021cab1e6a40b3'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.ibm.rules.studio.samples.feature' version='9.5.0.1-IF021'>
+      <properties size='10'>
+        <property name='artifact.size' value='2684'/>
+        <property name='download.size' value='2684'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.samples.feature'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-feature'/>
+        <property name='download.contentType' value='application/zip'/>
+        <property name='download.checksum.sha-512' value='c34a319b3853a3471d0059ab15e6d61fc841535282fe0ea186458bc59a7a6ed8485bad2ae0dc8e46301d804e598a800db81bee0b4f096393c08b1480f8dc5809'/>
+        <property name='download.checksum.sha-1' value='7d944f2f91e1471cbadb9a1b13e7d692ea29d717'/>
+        <property name='download.checksum.sha-256' value='7090be6c3da12d6b79686d27507fea2b855fbff8aeb80531736f2c55a458db1e'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.base' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='22244'/>
+        <property name='download.size' value='22244'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.base'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='5beaf062acd25d516fb8148b9e54e3f89354345dfb9320f1646ab8e008d68f81c9d46a64568e70beb92b6e06c48ba8d661be79b12a9f1f0973a130ab613618e9'/>
+        <property name='download.checksum.sha-1' value='fa6cda58aa9541cb46593182b8736e526e86621b'/>
+        <property name='download.checksum.sha-256' value='2de34711df63c64070225c2947a3f730c6c771d7b9559614dd3b14ee58ad0fc1'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.validation' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='1796040'/>
+        <property name='download.size' value='1796040'/>
+        <property name='download.checksum.sha-512' value='641c04627eac8719528b99555d463833f9bcaafba899aeafd48e0d99360db9c33e2fa3cf5f0af8df8949ab47afa7e15f2ba05892ebe2280a390d6c17f181eede'/>
+        <property name='download.checksum.sha-1' value='7e7a4605e3c5f40385ac521ec23e8bdc3f8cad03'/>
+        <property name='download.checksum.sha-256' value='80448aaf03bf7d558a5221b9b69cdf12924fe61dea47bac67e469d5b26f80a8e'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.tokenmodel' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='378008'/>
+        <property name='download.size' value='378008'/>
+        <property name='download.checksum.sha-512' value='692142fcdae800f032ffe7c50760615db82657e1de5426acac90a0c2ef1f52a9cf7018d9c9673429e40f4b9b12b3a0edc7838b7625bd16e1d50a8b82613f9d39'/>
+        <property name='download.checksum.sha-1' value='655c17c9a241d56ed08d4ef37638d616cf96ef4f'/>
+        <property name='download.checksum.sha-256' value='80fcb188a424466a2d80b08ab2b702d981f774dfe789c3aeee85195606f1c695'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.ruleanalysis' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='129155'/>
+        <property name='download.size' value='129155'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.ruleanalysis'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='427a6e3caa57f923204e031af8fd01d1203a50aee85d9337d34438cac66cf2cbeb96b7cc06425d42d4d2235d2a9d4e61b41914be7d8687d6b1a08675ea08619e'/>
+        <property name='download.checksum.sha-1' value='d5f4b68100edeedf53335055684d4a8a69bea41f'/>
+        <property name='download.checksum.sha-256' value='8916760e58d9e1f79538ffda9b78710fda953c066b2263eb546bac647cca4a5b'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.irl.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='65787'/>
+        <property name='download.size' value='65787'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.irl.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='7c1a974f6fba4d050244932033bafeb54e56ce2fd119af25a77971bc664634e3afa453e7d68980de9448bd4b4f72424aa1ae980101f94cd79e551e2554d89ee3'/>
+        <property name='download.checksum.sha-1' value='e60d6f27db5d1448a9d15c302ca10f2613d8ab8e'/>
+        <property name='download.checksum.sha-256' value='1d803768aa30640e7ddee47f118f62e037b5f1eed891df7aedb410813017292d'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.model.decisionservice.edit' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='61885'/>
+        <property name='download.size' value='61885'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.model.decisionservice.edit'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='4336b41d8608c681ed296e4fa62458993733e7d003db0e6f7c7257b94decb227fed59d0d18f61fb0138b4fc0379f4e05d4ab300600c6d7cf09c68190b215ab2c'/>
+        <property name='download.checksum.sha-1' value='afb6d1bfd688f86364d326b4aa1e4ad240f2feec'/>
+        <property name='download.checksum.sha-256' value='3f9f8949bb28c43d15afac8f98a47224e89c17dd92a71e14f0c49c763e435a3f'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.es' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='75137'/>
+        <property name='download.size' value='75137'/>
+        <property name='download.checksum.sha-512' value='69e78a07800bc3718ba6f1670358b98cbb5bc7cdf1fe94e250134fce6a9e257750d892c05dbac296c307778598ab1e7fa9a48cd9c55a6e63dcc2f4a462b8370f'/>
+        <property name='download.checksum.sha-1' value='63caa6af5c6111a59393d65a3adfca7b7c1621b9'/>
+        <property name='download.checksum.sha-256' value='ffe2791241e9de7c92940e8032a68bc854a952c9401c235f09c9d25808ea1029'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.javascript' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='34454'/>
+        <property name='download.size' value='34454'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.javascript'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='74077f834d283c62f3e3b560261133dfb4ba5e1fdf1f8efb1e3569c12c41097a8761621f7ed8988b6cb4b36349311c0fd3d41d6c85de781286fe55e015ede66f'/>
+        <property name='download.checksum.sha-1' value='0c28c6322d0b8e2e2d43bcc64247e2c96da573c3'/>
+        <property name='download.checksum.sha-256' value='0866ea833fa4d5b3cb23b73b97e8dac2bb653b05d0e8d3e0c4b2a609b66c04db'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.ui.diagram' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='738442'/>
+        <property name='download.size' value='738442'/>
+        <property name='download.checksum.sha-512' value='29d5b2e28aebf585e177df97a2e60e58b90fe6bf11772666518ca1814f0d1f5914e119c98e3f49a9f6f801f60f1282f836ab7291ff88aee536d3ae5b64e907dd'/>
+        <property name='download.checksum.sha-1' value='8f43c7be461c4f3195d46d4d60255a797179f046'/>
+        <property name='download.checksum.sha-256' value='c85d30c982f140ebbe70998d0897adb862f76e4c63df1fd7453005bd5c261d71'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.vocabulary.bom' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='252901'/>
+        <property name='download.size' value='252901'/>
+        <property name='download.checksum.sha-512' value='bf191b31e354ae443e754d042219943cc47c9e7e747ea923a3cd5d13ccdd0579a8dfbfa56fffbbcde7bec77eab75b25d23d46ecadf7e6783bd123c7760bd5de3'/>
+        <property name='download.checksum.sha-1' value='8df2a04248c85797d28498ef8786ffe3bdfca7bb'/>
+        <property name='download.checksum.sha-256' value='0b7227c5ea3c3d62a7ea7d71148afd503ddf1d64abe475e04bb8f2d63fca3d95'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='175690'/>
+        <property name='download.size' value='175690'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='0256a197b2229d1a31e5929208f8368c8be8c97e40989004ac27356f65aed08bffe945893fd98fe444436da8e5bfed1c2be883b09c927c70948d0c7a2ee0f20d'/>
+        <property name='download.checksum.sha-1' value='9a06eb8a130a26b6f7cded9fe4cd9a1c3a3bf1c5'/>
+        <property name='download.checksum.sha-256' value='409acf95d70f434e3c351eed3cd3c4c03c8855ecf739cad5dad37eb9675ff9d2'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.synchronization.shared' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='642911'/>
+        <property name='download.size' value='642911'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.synchronization.shared'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='803f56e44d01664d58ffe16cc4edfc976f4f04be6d33c425670af3e69ffbe63d86f9ebd6dc07603bc3637e5e5fd51bdbb5f2fff4181ba900cae70be3a62d5e4d'/>
+        <property name='download.checksum.sha-1' value='44e2cc214ec4b78a693191a3b8a54afab7bc8b08'/>
+        <property name='download.checksum.sha-256' value='ebfbb3a3203eb42e02c80f16a9246a65cc68e17c80622c00e18bc2cf34d5932a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.dvs' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='9105159'/>
+        <property name='download.size' value='9105159'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.dvs'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='78ab1849dc43119b51eee182bb2a638e4892b79fe5945d226af108bc0f84de926bd5f6073840285b56fed2dce8dfdcb498a7b26d5522998e4b872b15b2d1109f'/>
+        <property name='download.checksum.sha-1' value='9f71933b14d46fb4d4ea17ca7a98b4ac37eca502'/>
+        <property name='download.checksum.sha-256' value='ce430c9e873a6137f9524d1afcaf25fd0700c0b3aa89cf25adedaff0664a9064'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.views.eclipse.framework.runtime' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='6728916'/>
+        <property name='download.size' value='6728916'/>
+        <property name='download.checksum.sha-512' value='399384b090c286bd418f0a0fd18c441bd841374acf3cf932e0c4942d5072ea8a36a34fec6553a8ff1d3bd1bf3324b23303fc36fb42a582db7f5ca0a4aa0d7e3d'/>
+        <property name='download.checksum.sha-1' value='005f7c0deb92677e8898e9f801794cc9da8de4b4'/>
+        <property name='download.checksum.sha-256' value='ad3220e8f47fc1c733e9c79c7b4603b315b67722eca6a3f779d7441761847acd'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.brl.l10n' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='14890'/>
+        <property name='download.size' value='14890'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.brl.l10n'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='8f2d5bb377f36778bb9499348b23fa7de8afd00106c29573c65add6cd2d5c22f142c09fba5f550f039f734d2c9aa3979275e54b31525de801fc47808745b3cf3'/>
+        <property name='download.checksum.sha-1' value='db16a172648b637b308fbd06488add31ef0a1cc7'/>
+        <property name='download.checksum.sha-256' value='879e395c090cacef85cf73a21ca4809025a596a3663378ac1a1dd850f28b1b77'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.samples' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='270900'/>
+        <property name='download.size' value='270900'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.samples'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='a22ab549d6d7d21cdb61707233ddee0db1499473fc11bc172d7305df562c62a3c76dbf252c9f1609357bb62da87f36a78fd1b963d1a59d507f3855cceaf64931'/>
+        <property name='download.checksum.sha-1' value='d53a7af2b6db246717eb10e3c00a42b14f01babf'/>
+        <property name='download.checksum.sha-256' value='ae6d0e0560c8858d725d11495b36b6da8e62e2992d3d6728ffe1e68b322a9aa8'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.decisionservice.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='1051761'/>
+        <property name='download.size' value='1051761'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.decisionservice.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='240a7429a30a56682eb107b0760679d020e24509da35e97c2009090ba49cb52c6356f103ce2becdb9ab9fc8fd642f67f58cac8c1cda28fc1f2bf88ab0e005998'/>
+        <property name='download.checksum.sha-1' value='deadd077b545e8fdec74f62432087ff074b1e20a'/>
+        <property name='download.checksum.sha-256' value='97009c3375dca8854d8699dfb757addf8bfba7d8ac372a72f47f6ebe4aa723da'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.apache.commons.codec' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='309646'/>
+        <property name='download.size' value='309646'/>
+        <property name='download.checksum.sha-512' value='dc1de38ca8a8c231b1c4941dd5efd6d8f999862efef3bf293096ca09003de90b06ad28912d52006581d914f7f7cc3df414e578b5447d5bf1c5348963669306d2'/>
+        <property name='download.checksum.sha-1' value='d2a3346d0858693b7cf462c33aa8cfec8095e667'/>
+        <property name='download.checksum.sha-256' value='85640588b01ebe477a053d33533253afebed0d69a77ed85b645e7b66e2252759'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.res.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='551706'/>
+        <property name='download.size' value='551706'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.res.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='e91b645112d61ee9842da432a2d0dd7b3d9cd8adb634012591cb18d9ce1db2460f8a5a7cdc1d7a71cdfd86d4a28e7fcd7c08e2823497bc557e909dba05d98a04'/>
+        <property name='download.checksum.sha-1' value='d2bea17d59507b19bd38cfe9139a02f2abd4aac0'/>
+        <property name='download.checksum.sha-256' value='ae35488accaaf6175b4661fcbda85f2791702cb4964574abfc2ce8ec044dd53a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.nl' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='64862'/>
+        <property name='download.size' value='64862'/>
+        <property name='download.checksum.sha-512' value='90ed756c0dea44c072f4f33b60aa6fe003dd010f816befb90d39ace8cfa7203a6b41686d7fa57cb736c67009665ddbff01c5dfa07b42fdb73c6da3f517bd5087'/>
+        <property name='download.checksum.sha-1' value='18a2419e58c209706491ad6ceca8e32f4db4d659'/>
+        <property name='download.checksum.sha-256' value='99d5b878863928dbab2ee2a42190bb31f77158167e29078b1adb13f11e62f096'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.it' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='67296'/>
+        <property name='download.size' value='67296'/>
+        <property name='download.checksum.sha-512' value='d15e2bc63206f07c8c2f97e7d5ab1a2c46a6464f42df5dfb6bbdbafe26d14bed463be17042feb80bc537de2894bd86a70d96b0cd99db327d1847cf8e153b5519'/>
+        <property name='download.checksum.sha-1' value='cf483543c15ec6928ee42ad7f49cc2937152c34e'/>
+        <property name='download.checksum.sha-256' value='5475a89ce833025a6cf0fadd0cd8255b10a00d22082e4dbf1de186aa43a9ff28'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.brldf' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='815351'/>
+        <property name='download.size' value='815351'/>
+        <property name='download.checksum.sha-512' value='aec32e3c5325e5a32bd6bfb67e705d6e2438e3fceff28f4dcb9cf13d82c2fa614f47a447b16393239d240f97401c409b7e1a995f53291b46442ad0e17b892c47'/>
+        <property name='download.checksum.sha-1' value='6ebd843cc67951ae15709c495a030585fec24eef'/>
+        <property name='download.checksum.sha-256' value='0b190d0dfccd4cc284d616d5d57c69f0ffc7fb01102b74e21572fdaef2b2eb5b'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.meta' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='39201'/>
+        <property name='download.size' value='39201'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.meta'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='ae1f150ba75c50d09d486557e135e8ab6977406adf044a642c4552bca703e4e7e22bdc0784e3673bb879023059d9790f9055188e68d522691f303cdc61aa79b0'/>
+        <property name='download.checksum.sha-1' value='91a71f81abf4e8345b68e5e39bf4ca0b9451240d'/>
+        <property name='download.checksum.sha-256' value='e741c348c7d62f46cd1b9444605221da3a0aafcf05dbdfee18e7a95276ee9858'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.debug.opensource' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='338107'/>
+        <property name='download.size' value='338107'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.debug.opensource'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='86ad2a54b49475a14571160e2e945e117f1657001f12cfbf839fb6ae30288eb33b6221efcf88dc5e43c5018da45886f2fd2ca85f672c08b6bf1e21640e3343b0'/>
+        <property name='download.checksum.sha-1' value='34b8ca57dbe2abb8065d8474fd90b431a595738d'/>
+        <property name='download.checksum.sha-256' value='a57b668ef5249d3dc0218e1186deadf10b477351e99247c3dbfedcbe80fe9bf3'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.ibm.rules.studio.feature' version='9.5.0.1-IF021'>
+      <properties size='10'>
+        <property name='artifact.size' value='4600'/>
+        <property name='download.size' value='4600'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.feature'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-feature'/>
+        <property name='download.contentType' value='application/zip'/>
+        <property name='download.checksum.sha-512' value='e152e4d072f8789fbeb21c71ede1e842d81901ac41bf478977a7830611b71a1d4078195e76cd13e10c184bd9f8e8c2665b520e2ea68a25e73c69765c90a91162'/>
+        <property name='download.checksum.sha-1' value='e5e85d459ddaa59dae9d2e52c0a865d9baf19ec6'/>
+        <property name='download.checksum.sha-256' value='a8285f026546902c0d6619ec8d84ff167fd977a92991d4173c8cb053aed77153'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.testing.ui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='38998'/>
+        <property name='download.size' value='38998'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.testing.ui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='823b9abdf35f7ba14bcf4295f48cd2a2a8e4fcfddfa9d3db9b2669617ed82cfa47fef9dd92c55f40e49a8c0d5fb832cf5558f5c530174931e01bcc283079058c'/>
+        <property name='download.checksum.sha-1' value='8452dab086f6e70a4f4c71c62e1541d049ad0ac3'/>
+        <property name='download.checksum.sha-256' value='3853477df0ee3c91a036ca10321a6c896064ea87a9e61c173ad732344a77d3ca'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.synchronization.eclipseui' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='625854'/>
+        <property name='download.size' value='625854'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.synchronization.eclipseui'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='1487eeeef072226f4f31c24a8706d0bc8295cb48b8cf9129e7654d71c727a4edb73eb0bda8768e0bf8675fa9b7c0f96f6f51301b002138d849d6a77619099418'/>
+        <property name='download.checksum.sha-1' value='db1091d67591e3043f8912440eee301c725af36d'/>
+        <property name='download.checksum.sha-256' value='cb4aad0965061f8412874ae9ffb2c8ceb65e032ce0d9ca906980711b55569cd1'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.branding' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='13315'/>
+        <property name='download.size' value='13315'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.branding'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='c523693da7fbd3a6177716f7be619d246942e4ab3391b0e1941ccd76bcbf295e538d4c9e6feeafd9a31a60ccb2f5217be2ee1306f5bfb1237fa78a3a12a64b85'/>
+        <property name='download.checksum.sha-1' value='90fce2964baaf7621fea91a649777720ea7868fd'/>
+        <property name='download.checksum.sha-256' value='b72b82982c2830687a502aadfa26797e2e5f5ad9d0368919eb87ea4bc4be8727'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.brl' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='297507'/>
+        <property name='download.size' value='297507'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.brl'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='8bb68f84c46d08044ec77ec1065bbf78b130da2b88fa3e2c410c2d73d741cc6a322ae83bdaca3c61149110cf786dc1db94c2c87e39270315b4034a2f88486d66'/>
+        <property name='download.checksum.sha-1' value='8f9a459421bae2e40f5645a462699f04b6802d85'/>
+        <property name='download.checksum.sha-256' value='162dddc7b122508bed7c31c6091bd43f8d0b51a5b808e51d01fc91cd499b2915'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.res.tools' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='2089008'/>
+        <property name='download.size' value='2089008'/>
+        <property name='download.checksum.sha-512' value='4b9fa43aa6cac4d0af9c0bea19ac363ec7ddbaaef02233148311b9b71c20e3b6a37ae79b598b5a46757c7c70542ab68249b81f3ca08c4a72f2d729a0c17574ac'/>
+        <property name='download.checksum.sha-1' value='d431216bd44f5443d9c4a3687b11922d1e0509cd'/>
+        <property name='download.checksum.sha-256' value='031853cf22553ed1cf801a30fb05dc95c3ceb39c8761be45ca909e7617f04677'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.beans.syntacticeditor' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='14045'/>
+        <property name='download.size' value='14045'/>
+        <property name='download.checksum.sha-512' value='1982e0b6c1c12acd039d8d3b7e1515867ae5393caa689296b103433bc7fb8fc39000597b7b84fa44c23491c0e2d99d43ea843407072b6b5b8cc6c1e5d7b98a42'/>
+        <property name='download.checksum.sha-1' value='74ff09ba9ac2663c88f161890e29714108d93f8a'/>
+        <property name='download.checksum.sha-256' value='740b6c2b2b6c40719665af04b48e76d1557a1464e1eeebbcbcffd7f2dbab9538'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.dtreeeditor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='60254'/>
+        <property name='download.size' value='60254'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.dtreeeditor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='31b6e49efa3ebb0f766c4f58256e480848544860067ebb7a100c6fe9041d505b952c9a542e425469ef08415bfe798c614b693a7d220f3d2cdf1897519af3dd09'/>
+        <property name='download.checksum.sha-1' value='9500d1d9fbcdb7c825bb74cbafb50f34708ef103'/>
+        <property name='download.checksum.sha-256' value='f895ce9028beb8d172e3ae16cccc69450453be2b0a2e84850050f8e308be5b1d'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.fr' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='82518'/>
+        <property name='download.size' value='82518'/>
+        <property name='download.checksum.sha-512' value='98102341b134f2377ca9aeb1d21fc5650c927b287d6427a55068bdc820b0a676612cdaa1ed6bea5dc78694f119cf4ac44091044fa4e32ad3184f4ef58c9048b6'/>
+        <property name='download.checksum.sha-1' value='2535a4d126258cea3bdfeddcd142059a175d5319'/>
+        <property name='download.checksum.sha-256' value='4bc54d451903330b641a9735265639168f827f73feebbe5691cc62235d330c27'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.editor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='153496'/>
+        <property name='download.size' value='153496'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.editor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='14e45a65dfc537af5c9af133838c2143a058b7701ef698bfc418ca25059a20d4d812f29f229728837a25f64de8fa0a9eb56257d1151215b14d40ba87a4146ea4'/>
+        <property name='download.checksum.sha-1' value='19e217b09b6f6eb2c5d9b538ebc6878691956154'/>
+        <property name='download.checksum.sha-256' value='04ea2c93ccfad96c374645b0baeffdf8d0872c3411397cf2761620fed5172468'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.ko' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='66027'/>
+        <property name='download.size' value='66027'/>
+        <property name='download.checksum.sha-512' value='f54aea9c42a2ccc2524085146bd393266e778a7c41133651c1200277344ef2305f8fb4b5c11fb3fc6c9de05565dc63e7d7e1a18e2f8c79600c6b10d695e5c158'/>
+        <property name='download.checksum.sha-1' value='69197710d5fc322543590f3cdfd8735b953606fb'/>
+        <property name='download.checksum.sha-256' value='87f00b2ed0cd8064d03f2eda92fb49b243179a9b1addd015d1644e8257f887e0'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.no' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='48870'/>
+        <property name='download.size' value='48870'/>
+        <property name='download.checksum.sha-512' value='9f40d9fc82c3b7a6403fbd7e1414dca480fee96e23c58cd9ce31393f92762bd20f464b7d4befe8004c733ed8e4babb4c256e3c545872d98446e25629899e2bdd'/>
+        <property name='download.checksum.sha-1' value='68283411cecce22a1f528b132ba95343236f01e6'/>
+        <property name='download.checksum.sha-256' value='582bd0ed27f78cbdda052f24700fbd1e30493533809903b79e4c79a82d13d849'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.brl.l10n.zh' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='83997'/>
+        <property name='download.size' value='83997'/>
+        <property name='download.checksum.sha-512' value='858cdbcfa4f2dc6a470dcabe630f4c4ebe1e9a7961af7b8bb21156403c1bf2e7f847b401810435e51ba299acd7d34f94ad98d561fe15df7e8e04b1ecaa215577'/>
+        <property name='download.checksum.sha-1' value='6b13764b002d659840fdac5662690d007b8fb603'/>
+        <property name='download.checksum.sha-256' value='85153bdeb001a9883f05d732ddb36b6ad2dc90a3869bd31e76a715b8acfe8e48'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.shared' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='384454'/>
+        <property name='download.size' value='384454'/>
+        <property name='download.checksum.sha-512' value='2c2c86723f75a08c86ca686b3ae7d9e4afa0012373a4c4801ace4de5784d61335078a9d1b8fe9808660e6b6c126a073c7a063c05c7f15b93b95ce1c48aadf90d'/>
+        <property name='download.checksum.sha-1' value='7694ff3bfb20c190cd603516d943c5698c9154dc'/>
+        <property name='download.checksum.sha-256' value='e3ac10bc1feed0dc0f1d09e505384a22b83a9b57cdeffe3c9986ec1d06a8a469'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.icu.charsets' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='16643483'/>
+        <property name='download.size' value='16643483'/>
+        <property name='download.checksum.sha-512' value='0d0ad5c208341551cfc3340ba28ad1579022d6587e344749ae9339a05bedf66a2611f3052c41396c54a55ccba83e0cf0bd87dac756d551e73008374c49f55140'/>
+        <property name='download.checksum.sha-1' value='a7c8e554fab84679fa459a8d38f704031720a166'/>
+        <property name='download.checksum.sha-256' value='26505fcb12edc9384526ce89bde3cc63f500aff921013e34812b3f20bebc6ab5'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.res.ui.client' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='292971'/>
+        <property name='download.size' value='292971'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.res.ui.client'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='84405457d04f7e61498f80d414300a2c50a89ed9cfa415be12322dfdb94052067d4155ac9e46351e7c6c38ff6e76428780a940fceb076064c8ce63bb975e6d63'/>
+        <property name='download.checksum.sha-1' value='4f31186901461c609aa75dfbbd08f9d42f4fc911'/>
+        <property name='download.checksum.sha-256' value='fa075c29dcfe0b9936483bba160d24fb58f84d85356fe0841cdaf5544752fae0'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.model.irl' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='123220'/>
+        <property name='download.size' value='123220'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.model.irl'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='ba623d01b31332577cd0b692446c679a8604eb5357f3758a3cec9e65792b434ae842f85509e9ba7398561d84033cb7f7ceaabed7e85462b3e30157556e21766e'/>
+        <property name='download.checksum.sha-1' value='80b63e827e9a5e628ee75c55101691bd0ee1cf4f'/>
+        <property name='download.checksum.sha-256' value='0b7eccbb4c2e547fee92b9e5b8a25d8c1368c8d20a8f1fa187b0a5bd6740432f'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.ml.integration' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='585645'/>
+        <property name='download.size' value='585645'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.ml.integration'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='8757d537f7d69d8e215cc56fd9eb08a92f88f20c37b84700030e7f0d6949c6f83a4e01eb9b868f0821288d5c0f614058206425404d64d9a9ed7d481cb87fdd4b'/>
+        <property name='download.checksum.sha-1' value='af105d4ffb2f229964f35854ebdd70bb5d788166'/>
+        <property name='download.checksum.sha-256' value='ba451992aff4f624aa8dd1e8f1327510008d5090100f59625c6d5c091a74b1ca'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.studio.decisionservice.headless' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='99823'/>
+        <property name='download.size' value='99823'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='com.ibm.rules.studio.decisionservice.headless'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='6ab777e1e6be8f2c2d663cbe0becc46775d3f7423b15f7b8c46c40ada67cb655f5edd31f36f68abb0789b15615d80936501392644071c20a167508032a054931'/>
+        <property name='download.checksum.sha-1' value='b78ea2766079ea0f723c1ecb55741b62ce11e4a5'/>
+        <property name='download.checksum.sha-256' value='670f8a304bd395523947519d4043fc69c71eec2459cc17f826f410686d269e6a'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.editor.rule' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='45502'/>
+        <property name='download.size' value='45502'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.editor.rule'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='c8e1c9355d1b18aff0c9401fc8627beea42c74a4060bcd745f288d1f1052f42d7bd96208be066a52e71ccb3dfb3b8401c98ea67b5ab427add2781c263d152425'/>
+        <property name='download.checksum.sha-1' value='480e0ae9efdaf117f18f1b95db8025d3e61fd8b9'/>
+        <property name='download.checksum.sha-256' value='200cc478c9530be104fd36bf2bb9d94cb1d6523a938b9d538276e121432cecc6'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.eclipsemonkey' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='28497'/>
+        <property name='download.size' value='28497'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.eclipsemonkey'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='3d8937cbcae1e031f48c7e5ad3e9aa7ebe1358481f4c5edecbe197a42cb0559663cd0cf378410af71d5316dcc5c0a7a3a5cfaaa7b5fee826ec88dbe73393ebf4'/>
+        <property name='download.checksum.sha-1' value='df2e94afe6b31d07454445d52ffe75afe7e7ec1c'/>
+        <property name='download.checksum.sha-256' value='a30105c2d33757d3f0233cd10ebc913d81659bc1fc418002dcb60ace805c5cd3'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.editor.xml' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='24146'/>
+        <property name='download.size' value='24146'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.editor.xml'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='644f00f0c22ee21db4d940e4046881081a26a3fdd5ddd34663d8840cb5c356b7c72c683ca3fde6f54c9fa8df64e8fef71000774c842de980693b092d72b2d8a2'/>
+        <property name='download.checksum.sha-1' value='85dfd681a9dc24de95a09ae248c390468e19ce23'/>
+        <property name='download.checksum.sha-256' value='b9ed163babfba343c72fbf5639847ea0096ccfa245ff89c6ab969fdb818925ea'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.thirdparty.scribejava' version='9.5.0.1-IF021'>
+      <properties size='5'>
+        <property name='artifact.size' value='233546'/>
+        <property name='download.size' value='233546'/>
+        <property name='download.checksum.sha-512' value='43ff36f0b1dcd22af76c43340aa714b90c13b4e5ad694253b063af82c00849ba18e3d83668c77ea57d4e1d28dc2a47c1249873e00534dcc7362bdad06f759e94'/>
+        <property name='download.checksum.sha-1' value='49ffc5033beab8a79c4843bd74a325d54c021378'/>
+        <property name='download.checksum.sha-256' value='1149a491c254ab0723c9657b953ba1997dcbcdd9b26e9c84cd48251a66b3a45f'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.rfeditor' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='360959'/>
+        <property name='download.size' value='360959'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.rfeditor'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='239ccd4cb89b381ba250537c0aa73beddbbc1bdcc8e500d3386a396a737eacbe5c9436452a085ff65a7e32a27b946fa6c876fec5042edff3595867434e52a6c4'/>
+        <property name='download.checksum.sha-1' value='4752fddb3c259a8f9b4a82a32c5f029d9132581b'/>
+        <property name='download.checksum.sha-256' value='067b82da527d6a24359c1b33c3797e33e98195690bf846e8b025b288ea71a88b'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='ilog.rules.studio.staticanalysis' version='9.5.0.1-IF021'>
+      <properties size='9'>
+        <property name='artifact.size' value='203744'/>
+        <property name='download.size' value='203744'/>
+        <property name='maven-groupId' value='com.ibm.rules.studio'/>
+        <property name='maven-artifactId' value='ilog.rules.studio.staticanalysis'/>
+        <property name='maven-version' value='9.5.0.1-IF021'/>
+        <property name='maven-type' value='eclipse-plugin'/>
+        <property name='download.checksum.sha-512' value='0e8ba901c132465bd9a3e2057bae7dd51028b619391b4d9e70b330efca474f9e641a257587d4ee8a8446c832dfdbf723712fb6ad5c0d62f2a5fdab5c441c5562'/>
+        <property name='download.checksum.sha-1' value='903a6bbe8578bb7161037767392afd6e2d350a63'/>
+        <property name='download.checksum.sha-256' value='96cb878b11bbc59f68d7f3c7a81b705ec8c7da789215e77da16dcfef0bae4161'/>
+      </properties>
+    </artifact>
+  </artifacts>
+</repository>
