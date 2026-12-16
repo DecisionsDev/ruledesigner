@@ -2,7 +2,7 @@
 <?artifactRepository version='1.1.0'?>
 <repository name='ODM Cobol Updates' type='org.eclipse.equinox.p2.artifact.repository.simpleRepository' version='1'>
   <properties size='1'>
-    <property name='p2.timestamp' value='1794310257387'/>
+    <property name='p2.timestamp' value='1797248420353'/>
   </properties>
   <mappings size='3'>
     <rule filter='(&amp; (classifier=osgi.bundle))' output='${repoUrl}/plugins/${id}_${version}.jar'/>
@@ -50,20 +50,20 @@
         <property name='download.checksum.sha-256' value='294ad565102f6631c8a808187bdb27e3ff7e7465fac633f5851dac686bd7d1e1'/>
       </properties>
     </artifact>
-    <artifact classifier='org.eclipse.update.feature' id='com.ibm.rules.cobol.feature' version='9.6.0.0-20261110_105524'>
-      <properties size='4'>
-        <property name='download.size' value='1914'/>
-        <property name='artifact.size' value='1914'/>
-        <property name='download.checksum.sha-512' value='cb08f47189b65440ab4bbed172d84b682e0dfe3c206c4d55f203f99faf641e27802307942f5833299596ac1ac9055715f01877027664eb967a2846e2c24ae770'/>
-        <property name='download.checksum.sha-256' value='f0807422d68faf340d2ddf18e1a61eb32da230375d4adc5ada34a9b2b1162a50'/>
-      </properties>
-    </artifact>
     <artifact classifier='osgi.bundle' id='com.ibm.lang.preference.nl1' version='7.0.400.v201711011805'>
       <properties size='4'>
         <property name='download.size' value='17908'/>
         <property name='artifact.size' value='17908'/>
         <property name='download.checksum.sha-512' value='84c47060d4c41d67b4632a9aa9362b8403aad265cd6f82bc9c0abd6cfa833519bf5a0e8d1a5f2da6f537428714ea09601ae5f271a7c54ff226b0c5ac7540c0f2'/>
         <property name='download.checksum.sha-256' value='3c1fe1db8cb55e820f7662d9e8612232f1c4ac8ccd891405e1626e3ef330e826'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.zrules.pli' version='9.6.0.0-20261214_110813'>
+      <properties size='4'>
+        <property name='download.size' value='16957334'/>
+        <property name='artifact.size' value='16957334'/>
+        <property name='download.checksum.sha-512' value='dc4960d2d5c1d39ae69601883f7fb211243cef9399bb210ce64ce84ab3c7798d484799122fa0a198bbfad05bb4c18669553f4d29afbccece3a15a7c67ab29252'/>
+        <property name='download.checksum.sha-256' value='b6806354b759f1838486a84700b7fb0f3248eea68b80ca6e337fd473f03c75d8'/>
       </properties>
     </artifact>
     <artifact classifier='org.eclipse.update.feature' id='cobol.importer.nls2' version='8.0.700.v201711011805'>
@@ -178,20 +178,20 @@
         <property name='download.checksum.sha-256' value='46494635b724742d1fcb3fd3d1fcbd179c3c762dde087bd92fc4930905441dd9'/>
       </properties>
     </artifact>
-    <artifact classifier='org.eclipse.update.feature' id='com.ibm.rules.pli.feature' version='9.6.0.0-20261110_105524'>
-      <properties size='4'>
-        <property name='download.size' value='1909'/>
-        <property name='artifact.size' value='1909'/>
-        <property name='download.checksum.sha-512' value='4f3ab633ebde116e1f113c6fdc9d28e8e8b15b26108d84fd83f91c1fed22c89affac978d1f7fe7af70eab5f29ffbcc2907120b109e0bdef2895c99ceef68cf69'/>
-        <property name='download.checksum.sha-256' value='33eeb59df6b026ee6d8b005571e20f176d5eedf10dd51cc2d3b0e9ed44effbdc'/>
-      </properties>
-    </artifact>
     <artifact classifier='osgi.bundle' id='com.ibm.adapter.cobol.nl2' version='7.0.300.v201711011805'>
       <properties size='4'>
         <property name='download.size' value='17011'/>
         <property name='artifact.size' value='17011'/>
         <property name='download.checksum.sha-512' value='deee40b11e794009afc1759644ffc4d7f01ecb94f2f8d1024a07ac4a47c0531a760ef20407dc74ca1639cc4dbeb7477ecffa69771d1ce3065af5aca5a09f5652'/>
         <property name='download.checksum.sha-256' value='068b6eccdcb15058c1c8b007db2ebe54167d4efc31a08ff67f1e314cab5c828c'/>
+      </properties>
+    </artifact>
+    <artifact classifier='osgi.bundle' id='com.ibm.rules.zrules.zxom' version='9.6.0.0-20261214_110813'>
+      <properties size='4'>
+        <property name='download.size' value='45551147'/>
+        <property name='artifact.size' value='45551147'/>
+        <property name='download.checksum.sha-512' value='c0420c928480c087837b90ea7b5324f4675ab2fe64ad4b9804d2f72bca3a529cdcddabbcac8392186a19dff2873ed3744b5189e7f4f50b0c0553f4da273d6400'/>
+        <property name='download.checksum.sha-256' value='f56b5f3adc7e2fd7f66b1e527b4250524448227be4bb1a2d6250c48129132c3f'/>
       </properties>
     </artifact>
     <artifact classifier='osgi.bundle' id='com.ibm.propertygroup.ui.nl1' version='6.3.200.v201508241429'>
@@ -272,6 +272,14 @@
         <property name='artifact.size' value='4950'/>
         <property name='download.checksum.sha-512' value='af982c7b8ceafe6c4b2863bdac14e3860280b6804f71b21ada90850f1a7f6626da98b49e1da5f98a34a3a770211243cddff2578ab4161f10d79864cce192128e'/>
         <property name='download.checksum.sha-256' value='55b7b849f9476819f19fc5a50d812552e265990e6c0bedc75b6b2a3a2e060e17'/>
+      </properties>
+    </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.ibm.rules.cobol.feature' version='9.6.0.0-20261214_110813'>
+      <properties size='4'>
+        <property name='download.size' value='1914'/>
+        <property name='artifact.size' value='1914'/>
+        <property name='download.checksum.sha-512' value='241e9b325bae53c2d0891847aab2beb14bcddc1a8d9b6f9fbd901b74f555a3649e4ab7efc018f9cb6aad754526a6820502d62a67ae753ff300161810fd39a49c'/>
+        <property name='download.checksum.sha-256' value='1d7a4b6414d1921fbb6d769f2019fa46480b1124276fdc1711af3eddd4be5cc9'/>
       </properties>
     </artifact>
     <artifact classifier='osgi.bundle' id='pli.importer.uid' version='1.0.2.v20171106_2232'>
@@ -410,6 +418,14 @@
         <property name='download.checksum.sha-256' value='36d3788dcac6e20130a59936b2dc49c59fe10c1149519a362855aadb2685e77f'/>
       </properties>
     </artifact>
+    <artifact classifier='org.eclipse.update.feature' id='com.ibm.rules.pli.feature' version='9.6.0.0-20261214_110813'>
+      <properties size='4'>
+        <property name='download.size' value='1909'/>
+        <property name='artifact.size' value='1909'/>
+        <property name='download.checksum.sha-512' value='7a304fa0f45135e6afd51de6f0ee3674806b1f63e3a669ff57babc530e87bdab9dd153d3cb236df13ae7f91b37e7775d328a9ee54e4ce1788efba89296b91f28'/>
+        <property name='download.checksum.sha-256' value='c410d8238da4f50229ffcc50b0a5db3517a550e8ed54355f0247a08e100f59b0'/>
+      </properties>
+    </artifact>
     <artifact classifier='osgi.bundle' id='com.ibm.adapter.pli.nl1' version='8.0.500.v201711011805'>
       <properties size='4'>
         <property name='download.size' value='36770'/>
@@ -482,14 +498,6 @@
         <property name='download.checksum.sha-256' value='d03dfaefb11971ed6a7ed1ca7669bdaa4f57d2d0235d7155d65d63bf28863ad9'/>
       </properties>
     </artifact>
-    <artifact classifier='osgi.bundle' id='com.ibm.rules.zrules.zxom' version='9.6.0.0-20261110_105524'>
-      <properties size='4'>
-        <property name='download.size' value='45550969'/>
-        <property name='artifact.size' value='45550969'/>
-        <property name='download.checksum.sha-512' value='2f6428b419aeedae593322a0c0f6c0f368a774e544a8ea7dcda3cf8e119fe1e18805066f0b376ea98e1c41833c1d25707626b0d4a84b347ff23f620a83a4f694'/>
-        <property name='download.checksum.sha-256' value='625fd41f0cd87ea6a17f245c7cf9c70af6aa9009dc91c286ad73717b2f9221c8'/>
-      </properties>
-    </artifact>
     <artifact classifier='osgi.bundle' id='com.ibm.etools.lang.common.ui.nl1' version='7.0.400.v201711011805'>
       <properties size='4'>
         <property name='download.size' value='10792'/>
@@ -552,14 +560,6 @@
         <property name='artifact.size' value='13805'/>
         <property name='download.checksum.sha-512' value='ebe419ec5b7200614bd1f043d3fb0401ae7e16bcc58cf9b26c3c1a3ff9d7fb4ad287298b5c95650456af80aeb6186f0c7e3aeb9b5adc53376b00cfab9f5be939'/>
         <property name='download.checksum.sha-256' value='07d9257ce00d1dc93ed120f8d36d2013986b8fcf30e246da683ada0b3f5ffb8a'/>
-      </properties>
-    </artifact>
-    <artifact classifier='osgi.bundle' id='com.ibm.rules.zrules.pli' version='9.6.0.0-20261110_105524'>
-      <properties size='4'>
-        <property name='download.size' value='16957334'/>
-        <property name='artifact.size' value='16957334'/>
-        <property name='download.checksum.sha-512' value='979a1b6cbaa176504d59bae18cb69d0220f91c6360b789c612e0c2451b2add50451391b85d97a4e1ad7963d6810cace182d92beeb5eb20688983c7541182e923'/>
-        <property name='download.checksum.sha-256' value='dc5e71bf42fd384dfb5bfb4cd0b25a86c5845b08acbc1c57c228d6d6279a6135'/>
       </properties>
     </artifact>
     <artifact classifier='org.eclipse.update.feature' id='cobol.importer.linux' version='8.0.300.v20170809_2215'>
